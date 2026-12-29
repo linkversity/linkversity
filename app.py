@@ -10,6 +10,7 @@ Need help?
 Hope it helps! We welcome all questions and even requests for walkthroughs
 """
 
+import datetime
 import importlib
 import os
 import sys
@@ -107,6 +108,14 @@ def create_app(config_name="development"):
         True  # Ensures cookies are only sent over HTTPS
     )
     app.config["SESSION_COOKIE_SAMESITE"] = "Lax"  # or 'None' if cross-site
+
+    # Keep users signed in across browser/PWA restarts. The Flask session
+    # cookie is session-only, so Flask-Login's persistent remember cookie is
+    # what restores login after an installed PWA is closed and reopened.
+    app.config["REMEMBER_COOKIE_DURATION"] = datetime.timedelta(days=365)
+    app.config["REMEMBER_COOKIE_HTTPONLY"] = True
+    app.config["REMEMBER_COOKIE_SECURE"] = app.config["SESSION_COOKIE_SECURE"]
+    app.config["REMEMBER_COOKIE_SAMESITE"] = app.config["SESSION_COOKIE_SAMESITE"]
 
     setup_flask_admin(app)
     register_devstatic(app, modules_path)

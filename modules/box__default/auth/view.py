@@ -71,7 +71,7 @@ def register():
                 username=username
                 )
             print('4.4')
-            login_user(user)
+            login_user(user, remember=True)
 
             is_disabled = False
 
@@ -167,7 +167,7 @@ def login():
             flash("Please check your user id and password", "error")
             return redirect(url_for("auth.login"))
         
-        login_user(user)
+        login_user(user, remember=True)
 
         if request.is_json:
             token = user.generate_api_token(name=f"Login from {request.remote_addr} at {datetime.datetime.now()}")
