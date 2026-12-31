@@ -190,7 +190,7 @@ def protected_resource_metadata():
         {
             # The resource this document describes is the MCP endpoint:
             # clients validate the indicator against the URL they are
-            # accessing (https://linkversity.lol/mcp) and reject a
+            # accessing (https://linkversity.top/mcp) and reject a
             # mismatch. The REST API under /api/v1 accepts the same
             # bearer tokens but does not serve 401 challenges; if it ever
             # needs its own discovery, add a per-path

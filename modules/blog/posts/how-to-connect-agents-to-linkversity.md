@@ -16,7 +16,7 @@ That is the gap this closes. Linkversity speaks MCP, the open protocol ChatGPT, 
 
 In your agent's settings, add a **streamable-HTTP** server with this URL:
 
-`https://linkversity.lol/mcp`
+`https://linkversity.top/mcp`
 
 Or, if the client wants JSON config:
 
@@ -25,7 +25,7 @@ Or, if the client wants JSON config:
   "mcpServers": {
     "linkversity": {
       "type": "streamable-http",
-      "url": "https://linkversity.lol/mcp"
+      "url": "https://linkversity.top/mcp"
     }
   }
 }
@@ -66,7 +66,7 @@ More prompts that work today:
 
 Connecting the server is half of it. The other half is your agent knowing *which* tool to reach for and when. That is what the [Linkversity skill](/agents/skill) is: one markdown file your agent loads, containing the endpoint, all seven tools with their scopes, the save-by-name workflow, and the guardrails below.
 
-Point your agent's skill loader at `https://linkversity.lol/agents/skill`, or drop the markdown into its skills folder as `SKILL.md`. Agents that load it stop guessing.
+Point your agent's skill loader at `https://linkversity.top/agents/skill`, or drop the markdown into its skills folder as `SKILL.md`. Agents that load it stop guessing.
 
 ## What your agent can't do
 
@@ -85,6 +85,6 @@ Worth knowing before you hand it the keys:
 
 ## Start here
 
-Everything above lives on one page: [linkversity.lol/agents](/agents) with the endpoint, the config, and the skill. No account yet? [Make one](/register) first; the consent screen needs somewhere to send the token.
+Everything above lives on one page: [linkversity.top/agents](/agents) with the endpoint, the config, and the skill. No account yet? [Make one](/register) first; the consent screen needs somewhere to send the token.
 
 Your collections were always the good part. Now they answer when spoken to.

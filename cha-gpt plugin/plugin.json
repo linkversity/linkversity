@@ -6,7 +6,7 @@
   "author": {
     "name": "Linkversity"
   },
-  "homepage": "https://linkversity.lol",
+  "homepage": "https://linkversity.top",
   "license": "MIT",
   "keywords": ["learning", "collections", "links", "bookmarks", "education"],
   "extensions": {
@@ -18,10 +18,10 @@
         "developerName": "Linkversity",
         "category": "Education & Research",
         "capabilities": ["Search collections", "Read collections", "Save links", "Create collections"],
-        "websiteURL": "https://linkversity.lol",
-        "supportURL": "https://linkversity.lol/contact",
-        "privacyPolicyURL": "https://linkversity.lol/privacy-policy",
-        "termsOfServiceURL": "https://linkversity.lol/terms",
+        "websiteURL": "https://linkversity.top",
+        "supportURL": "https://linkversity.top/contact",
+        "privacyPolicyURL": "https://linkversity.top/privacy-policy",
+        "termsOfServiceURL": "https://linkversity.top/terms",
         "defaultPrompt": [
           "Find public Linkversity collections about machine learning",
           "Save this article to my Linkversity collection",

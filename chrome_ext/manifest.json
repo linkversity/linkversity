@@ -10,7 +10,7 @@
   ],
   "host_permissions": [
     "http://localhost/*",
-    "https://linkversity.lol/*"
+    "https://linkversity.top/*"
   ],
   "action": {
     "default_popup": "popup.html",

@@ -1,30 +1,30 @@
 # cat /etc/nginx/sites-available/linkversity
 server {
     listen 80;
-    server_name linkversity.lol www.linkversity.lol;
+    server_name linkversity.top www.linkversity.top;
 
     # Redirect all HTTP to HTTPS
-    return 301 https://linkversity.lol$request_uri;
+    return 301 https://linkversity.top$request_uri;
 }
 
 # www -> apex: avoid duplicate content (canonical host only)
 server {
     listen 443 ssl http2;
-    server_name www.linkversity.lol;
+    server_name www.linkversity.top;
 
-    ssl_certificate /etc/letsencrypt/live/linkversity.lol/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/linkversity.lol/privkey.pem;
+    ssl_certificate /etc/letsencrypt/live/linkversity.top/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/linkversity.top/privkey.pem;
 
-    return 301 https://linkversity.lol$request_uri;
+    return 301 https://linkversity.top$request_uri;
 }
 
 server {
     listen 443 ssl http2;
-    server_name linkversity.lol;
+    server_name linkversity.top;
 
     # --- SSL ---
-    ssl_certificate /etc/letsencrypt/live/linkversity.lol/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/linkversity.lol/privkey.pem;
+    ssl_certificate /etc/letsencrypt/live/linkversity.top/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/linkversity.top/privkey.pem;
 
     ssl_protocols TLSv1.2 TLSv1.3;
     ssl_ciphers 'ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384';
