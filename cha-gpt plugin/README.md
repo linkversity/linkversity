@@ -20,7 +20,7 @@ plugin**. The plugin connects to the Linkversity MCP server and lets ChatGPT:
 ## Before you upload
 
 1. Make sure the MCP server is running and reachable over **HTTPS** at the URL
-   in `mcp.json` (`https://linkversity.lol/mcp`). See `../mcp-server/README.md`
+   in `mcp.json` (`https://linkversity.top/mcp`). See `../mcp-server/README.md`
    for the nginx proxy snippet.
 2. If your domain differs, edit `mcp.json` (`mcpServers.linkversity.url`) and
    the URLs in `plugin.json`.

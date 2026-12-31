@@ -216,7 +216,7 @@ const pressKey = async (key) => {
   // Success banner instead of a silent close.
   assert.strictEqual(el("success-banner").classList.contains("hidden"), false, "banner shown");
   assert.strictEqual(el("success-text").textContent, "Saved to Learning › General");
-  assert.strictEqual(el("open-link").getAttribute("href"), "https://linkversity.lol/alice/learning",
+  assert.strictEqual(el("open-link").getAttribute("href"), "https://linkversity.top/alice/learning",
     "open link points at the saved path");
   assert.strictEqual(el("save-btn").textContent, "Saved ✓");
   assert(el("close-countdown").textContent.includes("Closing in"), el("close-countdown").textContent);

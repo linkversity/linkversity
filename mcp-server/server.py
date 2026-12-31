@@ -2,7 +2,7 @@
 
 Runs separately from Flask and calls the Linkversity REST API over HTTP:
 
-    export LINKVERSITY_API_URL="https://linkversity.lol"
+    export LINKVERSITY_API_URL="https://linkversity.top"
     python server.py          # streamable-http on 0.0.0.0:8001/mcp
 
 If the incoming MCP request carries an Authorization: Bearer header, it is
@@ -38,14 +38,14 @@ _WRITE = ToolAnnotations(
 )
 
 # DNS-rebinding protection: only accept requests for the public host
-# (nginx proxies /mcp with Host: linkversity.lol) and localhost for probes.
+# (nginx proxies /mcp with Host: linkversity.top) and localhost for probes.
 _security = TransportSecuritySettings(
     enable_dns_rebinding_protection=True,
     allowed_hosts=[
         h
         for h in (
-            os.environ.get("LINKVERSITY_MCP_ALLOWED_HOST", "linkversity.lol"),
-            "www.linkversity.lol",
+            os.environ.get("LINKVERSITY_MCP_ALLOWED_HOST", "linkversity.top"),
+            "www.linkversity.top",
             "127.0.0.1:*",
             "localhost:*",
             "[::1]:*",

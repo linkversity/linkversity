@@ -3,7 +3,7 @@
 // popup via <script src="config.js">.
 self.LINKVERSITY = Object.freeze({
   // API origin (no trailing slash).
-  baseUrl: "https://linkversity.lol",
+  baseUrl: "https://linkversity.top",
   // Abort hanging requests after this many milliseconds.
   requestTimeoutMs: 15000,
   // Number of paths fetched per page.

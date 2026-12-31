@@ -11,7 +11,7 @@ sections. Talk to it through the MCP server (streamable-HTTP).
 ## Connect
 
 - Type: `streamable-http`
-- URL: `https://linkversity.lol/mcp`
+- URL: `https://linkversity.top/mcp`
 
 Every MCP call needs a connected account: the server answers HTTP 401
 with a `WWW-Authenticate` challenge until a valid token arrives, which is
@@ -62,7 +62,7 @@ use. Clients handle this themselves — never ask the user to paste a token.
 
 ## REST fallback
 
-Base URL `https://linkversity.lol/api/v1`, same bearer token:
+Base URL `https://linkversity.top/api/v1`, same bearer token:
 
 - `GET /public/collections?q=<query>&per_page=<n>`
 - `GET /public/collections/<id>` and `GET /public/collections/<id>/links`

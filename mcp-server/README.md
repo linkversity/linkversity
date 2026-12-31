@@ -11,7 +11,7 @@ cd mcp-server
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-export LINKVERSITY_API_URL="https://linkversity.lol"   # the Flask app
+export LINKVERSITY_API_URL="https://linkversity.top"   # the Flask app
 export LINKVERSITY_MCP_PORT=8001
 python server.py
 ```
@@ -26,19 +26,19 @@ or export them when running by hand.
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `LINKVERSITY_API_URL` | `http://127.0.0.1:5000` | Base URL of the Flask app the tools call. Production: `https://linkversity.lol` |
+| `LINKVERSITY_API_URL` | `http://127.0.0.1:5000` | Base URL of the Flask app the tools call. Production: `https://linkversity.top` |
 | `LINKVERSITY_MCP_HOST` | `0.0.0.0` | Bind address. Use `127.0.0.1` in production - nginx is the only intended client |
 | `LINKVERSITY_MCP_PORT` | `8001` | Listen port (must match the nginx `proxy_pass`) |
 | `LINKVERSITY_API_TIMEOUT` | `15` | Seconds before a Flask API call is aborted |
-| `LINKVERSITY_MCP_ALLOWED_HOST` | `linkversity.lol` | Public hostname accepted in the `Host` header (DNS-rebinding protection). Extra hosts can't be added here - edit `allowed_hosts` in `server.py` for more |
+| `LINKVERSITY_MCP_ALLOWED_HOST` | `linkversity.top` | Public hostname accepted in the `Host` header (DNS-rebinding protection). Extra hosts can't be added here - edit `allowed_hosts` in `server.py` for more |
 | `LINKVERSITY_API_TOKEN` | *(unset)* | **Dev only.** Fallback bearer token forwarded to the API when the incoming MCP request has no `Authorization` header. Leave unset in production - it would apply to every unauthenticated caller |
 
 Minimum for production:
 
 ```ini
-Environment="LINKVERSITY_API_URL=https://linkversity.lol"
+Environment="LINKVERSITY_API_URL=https://linkversity.top"
 Environment="LINKVERSITY_MCP_HOST=127.0.0.1"
-Environment="LINKVERSITY_MCP_ALLOWED_HOST=linkversity.lol"
+Environment="LINKVERSITY_MCP_ALLOWED_HOST=linkversity.top"
 ```
 
 ## Auth
@@ -85,7 +85,7 @@ Full ready-to-paste files:
 `~/code/notes/linkversity/linkversity-mcp.nginx` and
 `~/code/notes/linkversity/linkversity-mcp.service`.
 
-Then the public MCP URL is `https://linkversity.lol/mcp` and matches
+Then the public MCP URL is `https://linkversity.top/mcp` and matches
 `cha-gpt plugin/mcp.json`.
 
 ## Tools

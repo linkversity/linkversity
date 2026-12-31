@@ -52,7 +52,7 @@ const send = (msg) => new Promise((resolve) => {
   assert.strictEqual(res.success, true, `expected success, got ${JSON.stringify(res)}`);
   assert.strictEqual(store.api_token, "abc123", "token stored");
   assert(typeof store.logged_in_at === "number", "login timestamp stored");
-  assert(lastAuthUrl.startsWith("https://linkversity.lol/slack/chrome_ext_auth"), `auth url: ${lastAuthUrl}`);
+  assert(lastAuthUrl.startsWith("https://linkversity.top/slack/chrome_ext_auth"), `auth url: ${lastAuthUrl}`);
   assert(lastAuthUrl.includes(encodeURIComponent(REDIRECT)), "redirect_uri is encoded");
   console.log("✓ successful login stores the token");
 

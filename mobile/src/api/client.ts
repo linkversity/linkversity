@@ -3,7 +3,7 @@ import { Platform } from 'react-native';
 import { useAuthStore } from '../store/useAuthStore';
 
 // For Android emulator, 10.0.2.2 points to localhost of the host machine.
-const BASE_URL = 'https://linkversity.lol'; 
+const BASE_URL = 'https://linkversity.top'; 
 
 export const apiClient = axios.create({
   baseURL: BASE_URL,

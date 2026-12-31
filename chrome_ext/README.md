@@ -41,7 +41,7 @@ For a shareable build, zip the folder (`chrome_ext.zip` in the repo root).
 ### Safety
 
 - **Login** – `chrome.identity.launchWebAuthFlow` redirects to
-  `https://linkversity.lol/slack/chrome_ext_auth`, which hands back an API
+  `https://linkversity.top/slack/chrome_ext_auth`, which hands back an API
   token. The token is stored in `chrome.storage.local`.
 - **Save** – POSTs `{url, title, section_id}` to `/slack/api/save-link`.
 - Only `http(s)` pages can be saved; everything else (`chrome://`, files, …)
@@ -71,7 +71,7 @@ For a shareable build, zip the folder (`chrome_ext.zip` in the repo root).
 - `activeTab` – read the current tab's URL/title when you open the popup
 - `storage` – remember the API token and your last path/section
 - `identity` – OAuth-style login
-- host permissions for `https://linkversity.lol` (the API) and
+- host permissions for `https://linkversity.top` (the API) and
   `http://localhost` (local development)
 
 ## API notes

@@ -3,7 +3,7 @@
   "mcpServers": {
     "linkversity": {
       "type": "streamable-http",
-      "url": "https://linkversity.lol/mcp",
+      "url": "https://linkversity.top/mcp",
       "extensions": {
         "com.openai": {
           "auth": {
